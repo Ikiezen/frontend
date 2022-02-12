@@ -7,3 +7,19 @@ img {
     height: 400px;
     align-items: center;
 }
+
+table tr td {
+    color: whitesmoke;
+    border-style: dotted;
+    border-width: 1px;
+    border-color: chocolate;
+    text-align: justify;
+}
+
+th {
+    color: whitesmoke;
+    border-style: dotted;
+    border-width: 1px;
+    border-color: steelblue;
+    text-align: center;
+}
