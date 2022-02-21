@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=firefox">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js playground</title>
+</head>
+
+<body style="background-color: cadetblue;">
+
+    <h2 style="text-align: center;color: whitesmoke;">
+        <a style="color: coral;" href="starters.html">click for previous steps</a>
+        <br>And now, let us dive into js lol
+    </h2>
+    <hr>
+    <div style="text-align: center;">
+        <button id="button" type="button" onclick="click()">Click to do stuff</button>
+    </div>
+    <script>
+        const btn = document.getElementById("button");
+
+        btn.addEventListener("click", () => {
+
+            if (btn.innerText === "Click to do stuff") {
+                btn.innerText = "You clicked me!";
+            } else {
+                btn.innerText = "Click to do stuff";
+            }
+        })
+    </script>
+</body>
+
+</html>
