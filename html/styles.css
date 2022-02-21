@@ -1,6 +1,11 @@
+.text,
 h1,
-h2 {
+h2,
+li,
+dl,
+dt {
     text-align: center;
+    color: whitesmoke;
 }
 
 img {
@@ -22,4 +27,8 @@ th {
     border-width: 1px;
     border-color: steelblue;
     text-align: center;
+}
+
+th :nth-child(even) {
+    color: yellow
 }
