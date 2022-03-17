@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="../css/playground.css">
 </head>
 
-<body>
+<body class="bb">
     <div class="main">
         <h2>
             <a href="starters.html"><em>The Second Coming of Cringe</em><br></a> And now, let us dive into js lol
@@ -18,8 +18,11 @@
     <hr>
 
     <div class="main">
-        <div>
+        <div class="main">
             <button class="b1" id="b1">Click to do stuff</button>
+        </div>
+        <div class="main">
+            <button class="b1" id="b2"> NI🅱️🅱️A MODE SWITCHER</button>
         </div>
     </div>
 
@@ -36,6 +39,18 @@
                 btn.innerText = "Click to do stuff";
             }
         })
+
+        const btn2 = document.getElementById("b2")
+
+        const main = document.getElementsByClassName("bb");
+        const colors = ["rgb(29, 143, 158)", "rgba(11, 11, 12, 0.781)"];
+        clicks = 0;
+        btn2.addEventListener("click", () => {
+                main[0].style.backgroundColor = colors[clicks % 2];
+                clicks++;
+            }
+
+        )
     </script>
 </body>
 
