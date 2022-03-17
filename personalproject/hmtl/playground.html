@@ -6,20 +6,27 @@
     <meta http-equiv="X-UA-Compatible" content="IE=firefox">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>js playground</title>
+    <link rel="stylesheet" href="../css/playground.css">
 </head>
 
-<body style="background-color: cadetblue;">
-
-    <h2 style="text-align: center;color: whitesmoke;">
-        <a style="color: coral;" href="starters.html">click for previous steps</a>
-        <br>And now, let us dive into js lol
-    </h2>
-    <hr>
-    <div style="text-align: center;">
-        <button id="button" type="button" onclick="click()">Click to do stuff</button>
+<body>
+    <div class="main">
+        <h2>
+            <a href="starters.html"><em>The Second Coming of Cringe</em><br></a> And now, let us dive into js lol
+        </h2>
     </div>
+    <hr>
+
+    <div class="main">
+        <div>
+            <button class="b1" id="b1">Click to do stuff</button>
+        </div>
+    </div>
+
+
+
     <script>
-        const btn = document.getElementById("button");
+        const btn = document.getElementById("b1");
 
         btn.addEventListener("click", () => {
 
