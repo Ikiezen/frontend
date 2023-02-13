@@ -3,8 +3,56 @@ body {
     font-family: 'Montserrat', sans-serif;
 }
 
-li {
-    color: limegreen
+aside {
+    width: 370px;
+    background: #1E2939;
+}
+
+.cv-photo {
+    margin-top: 25px;
+    width: 370px;
+}
+
+.contact-block {
+    margin-top: 51px;
+    margin-left: 40px;
+    color: white
+}
+
+.tech-block {
+    margin-top: 47px;
+    margin-left: 40px;
+    color: white
+}
+
+
+.contact-links {
+    color: white;
+}
+
+.contact-links a {
+    opacity: 0.5;
+}
+
+.soft-skills-block {
+    margin-left: 40px;
+    margin-top: 44px;
+    color: white
+}
+.list-secondary {
+    padding-left: 0;
+}
+.list-secondary li {
+    color: #FB6D3A;
+    font-size: 14px;
+    line-height: 24px;
+    margin-left: 0;
+    padding-left: 0;
+    list-style-position: inside;
+}
+
+.list-secondary span {
+    color: white;
 }
 
 .wrapper {
@@ -16,15 +64,6 @@ li {
     box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.1);
 }
 
-.main-description {
-    margin: 20px 40px 20px 40px;
-    padding: 40px 10px 5px 3px;
-    background-color: aqua;
-}
-
-.block-2 {
-    margin: 10px;
-    padding: 50px;
-    background: navajowhite;
-
+.bold {
+    font-weight: 700;
 }
