@@ -25,7 +25,6 @@ aside {
     color: white
 }
 
-
 .contact-links {
     color: white;
 }
@@ -39,9 +38,11 @@ aside {
     margin-top: 44px;
     color: white
 }
+
 .list-secondary {
     padding-left: 0;
 }
+
 .list-secondary li {
     color: #FB6D3A;
     font-size: 14px;
@@ -66,4 +67,108 @@ aside {
 
 .bold {
     font-weight: 700;
+}
+
+main {
+    padding: 102px 88px 102px 88px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.main-description {
+    width: 400px;
+    margin-bottom: 40px;
+}
+
+.main-description p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #595959;
+}
+
+.job-title {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.main-name {
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 55px;
+}
+
+.projects {
+    width: 485px;
+    margin-bottom: 51px;
+}
+
+.main-subject {
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 27px;
+}
+
+
+.list-primary {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    color: black;
+    padding-left: 0;
+    list-style: inside;
+}
+
+.projects .list-primary {
+    list-style: inside decimal;
+}
+
+.list-primary-item {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #595959;
+    text-decoration: none;
+}
+
+.position-primary {
+    /* position orange{color} */
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+
+    /* identical to box height */
+
+    color: #000000;
+}
+
+.position-secondary {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+
+    /* identical to box height */
+
+    color: #FB6D3A;
+}
+
+
+
+.date-primary .date-secondary {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15px;
+
+    /* identical to box height */
+
+    color: black;
+}
+
+.date-primary {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15px;
+    color: #A8A8A8;
 }
