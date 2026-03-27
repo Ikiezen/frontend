@@ -1,0 +1,64 @@
+
+/* Set the overall spacing between cells */
+.multiply {
+    border-collapse: separate; /* Ensures that spacing between cells is visible */
+    border-spacing: 0.5em; /* Adds space between each table cell */
+    width: 100%; /* Makes the table take up full width of its container */
+  }
+  
+  /* Add padding to table headers */
+  th {
+    padding: 0.5em 1em; /* Adds padding to top/bottom (0.5em) and left/right (1em) */
+    text-align: center; /* Centers the text in the header */
+    background-color: #f4f4f4; /* Optional: Adds a background color to the header */
+    border: 1px solid #ddd; /* Optional: Adds a border around table headers */
+  }
+  
+  /* Add padding to table data cells */
+  td {
+    padding: 0.5em 1em; /* Adds padding to table data cells */
+    text-align: center; /* Centers the text in each cell */
+    border: 1px solid #ddd; /* Adds a border around table data cells */
+  }
+  
+  /* Style for the table row with a different background color */
+  tr:nth-child(even) {
+    background-color: #f9f9f9; /* Optional: Zebra striping for alternating rows */
+  }
+  
+  tr:nth-child(odd) {
+    background-color: #ffffff; /* Optional: For odd rows */
+  }
+
+  .multiply {
+    border-collapse: separate; /* Ensures that spacing between cells is visible */
+    border-spacing: 0.5em; /* Adds space between each table cell */
+    width: 100%; /* Makes the table take up full width of its container */
+    background-color: #333; /* Dark background for the table */
+    color: #f9f9f9; /* Light text color */
+}
+
+th {
+    padding: 0.5em 1em; /* Adds padding to top/bottom (0.5em) and left/right (1em) */
+    text-align: center; /* Centers the text in the header */
+    background-color: #444; /* Darker background for table headers */
+    border: 1px solid #555; /* Subtle border around table headers */
+    color: #f9f9f9; /* Light text color for headers */
+}
+
+td {
+    padding: 0.5em 1em; /* Adds padding to table data cells */
+    text-align: center; /* Centers the text in each cell */
+    border: 1px solid #555; /* Subtle border around table data cells */
+    color: #f9f9f9; /* Light text color for data cells */
+}
+
+tr:nth-child(even) {
+    background-color: #444; /* Dark background for even rows */
+}
+
+tr:nth-child(odd) {
+    background-color: #333; /* Dark background for odd rows */
+}
+
+  

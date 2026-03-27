@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab 05</title>
+  <link href="jquery-ui.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Trebuchet MS", sans-serif;
+      margin: 50px;
+    }
+
+    .demoHeaders {
+      margin-top: 2em;
+    }
+
+    #dialog-link {
+      padding: .4em 1em .4em 20px;
+      text-decoration: none;
+      position: relative;
+    }
+
+    #dialog-link span.ui-icon {
+      margin: 0 5px 0 0;
+      position: absolute;
+      left: .2em;
+      top: 50%;
+      margin-top: -8px;
+    }
+
+    #icons {
+      margin: 0;
+      padding: 0;
+    }
+
+    #icons li {
+      margin: 2px;
+      position: relative;
+      padding: 4px 0;
+      cursor: pointer;
+      float: left;
+      list-style: none;
+    }
+
+    #icons span.ui-icon {
+      float: left;
+      margin: 0 4px;
+    }
+
+    .fakewindowcontain .ui-widget-overlay {
+      position: absolute;
+    }
+
+    select {
+      width: 200px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Accordion -->
+  <h2 class="demoHeaders">Lab 04</h2>
+  <div id="accordion">
+    <h3>First</h3>
+    <div id="tabs">
+      <ul>
+        <li><a href="#tabs-1">Table</a></li>
+        <li><a href="#tabs-2">Controls</a></li>
+
+      </ul>
+      <div id="tabs-1">
+        <table id="stuff" class="ui-widget ui-widget-content">
+          <thead class="ui-widget-header ">
+            <th>selected</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Category</th>
+          </thead>
+          <tbody>
+
+            <tr>
+              <td>
+                <div class="radio-group">
+                  <input type="radio" id="radio1" name="itemRadio">
+                  <label for="radio1"></label>
+                </div>
+              </td>
+              <td>Eggs</td>
+              <td>10$</td>
+              <td>Food</td>
+            </tr>
+            <tr>
+              <td>
+                <div class="radio-group">
+                  <input type="radio" id="radio1" name="itemRadio">
+                  <label for="radio1"></label>
+                </div>
+              </td>
+              <td>Kieliński</td>
+              <td>5 PLN</td>
+              <td>Food</td>
+            </tr>
+            <tr>
+              <td>
+                <div class="radio-group">
+                  <input type="radio" id="radio1" name="itemRadio">
+                  <label for="radio1"></label>
+                </div>
+              </td>
+              <td>Perplexity</td>
+              <td>20$</td>
+              <td>Subscription</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <button id="add-new">Add New</button>
+
+
+
+      </div>
+      <div id="tabs-2" style="display: flex; flex-flow: row;">
+        <div id="slider1" class="slider"></div>
+        <p style="margin-left: 2em;">
+          <label for="slider1-value">Temperature:</label>
+          <input type="text" readonly="" id="slider1-value"
+            style="border:0; background-color: rgba(0, 0, 0, 0); color: white;">
+        </p>
+
+        <div id="slider2"></div>
+        <p style="margin-left: 2em;">
+          <label for="slider2-value">Moisture(%):</label>
+          <input type="text" readonly="" id="slider2-value"
+            style="border:0; background-color: rgba(0, 0, 0, 0); color: white;">
+        </p>
+        <div id="slider3"></div>
+        <p style="margin-left: 2em;">
+          <label for="slider3-value">AQI:</label>
+          <input type="text" readonly="" id="slider3-value"
+            style="border:0; background-color: rgba(0, 0, 0, 0); color: white;">
+        </p>
+      </div>
+
+      <h3>Get used to it</h3>
+    </div>
+    <h3>Second</h3>
+    <div>Phasellus mattis tincidunt nibh.</div>
+    <h3>Third</h3>
+    <div>Nam dui erat, auctor a, dignissim quis.</div>
+    <h3>Forth</h3>
+    <div>Make it count!</div>
+  </div>
+  </div>
+
+  <div id="dialog-form" title="Add Stuff">
+    <p class="validateTips">All form fields are required.</p>
+
+    <form>
+      <fieldset>
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" value="Something" class="text ui-widget-content ui-corner-all">
+        <label for="price">Price</label>
+        <input type="text" name="price" id="price" value="20$" class="text ui-widget-content ui-corner-all">
+        <label for="category">Category</label>
+        <input type="text" name="category" id="category" value="Food" class="text ui-widget-content ui-corner-all">
+
+        <!-- Allow form submission with keyboard without duplicating the dialog button -->
+        <input type="submit" tabindex="-1" style="position:absolute; top:-1000px">
+      </fieldset>
+    </form>
+  </div>
+
+  <style>
+    #slider1 .ui-slider-handle {
+    --bg: blue;
+    outline: 0;
+    background-color: var(--bg);
+    border-radius: 50%;
+    top: -.6em;
+}
+
+  </style>
+
+  <script src="external/jquery/jquery.js"></script>
+<script src="jquery-ui.js"></script>
+<script>
+  $("#accordion").accordion(
+    {
+      heightStyle: "content",
+      collapsible: true
+    });
+  $("#tabs").tabs();
+</script>
+
+
+  <script>
+    var hue;
+    $ (
+      function() {
+        var handle = $( "#slider1-value");
+        $("#slider1").slider({
+          min: 15,
+          max: 25,
+          value: 20,
+          range: "min",
+          
+          orientation: "vertical",
+          slide: function (event, ui) {
+            $("#slider1-value").val(ui.value);
+            hue = ( ui.value - ui.min ) / (ui.max - ui.min) * 240;
+            console.log( $("#slider1").css("--bg"));
+            $ (".ui-widget-content").css("--bg", "hsl(" + hue + ", 100, 50) !important") ;
+            $ (".ui-slider-range").css("transition"  ,"background-color 0.2s") ;
+            
+            
+            console.log( $(".ui-slider-handle").css("background-color"));
+            $ (".ui-slider-handle").css("border-color", "hsl(" + hue + ", 100, 50)") ;
+            $ (".ui-slider-handle").css("transition" ,"background-color 0.2s") ;
+          }
+        })
+        $(
+          "#slider1-value"
+        ).val($("#slider1").slider("value"));
+      
+        var handle = $( "#slider2-value");
+        $("#slider2").slider({
+          min: 0,
+          max: 100,
+          value: 80,
+          range: "min",
+          orientation: "vertical",
+          create: function() {
+          handle.text( $( this ).slider( "value" ) );
+        },
+          slide: function (event, ui) {
+            $("#slider2-value").val(ui.value);
+          }
+        })
+        $(
+          "#slider2-value"
+        ).val($("#slider2").slider("value"));
+      
+        $("#slider3").slider({
+          min: 0,
+          max: 500,
+          value: 240,
+          range: "min",
+          orientation: "vertical",
+          create: function() {
+          handle.text( $( this ).slider( "value" ) );
+        },
+          slide: function (event, ui) {
+            $("#slider3-value").val(ui.value);
+          }
+        })
+        $(
+          "#slider3-value"
+        ).val($("#slider3").slider("value"));
+        
+      }
+  
+    )
+  
+  </script>
+  
+<script>$(function () {
+  var dialog, form,
+    name = $("#name"),
+    price = $("#price"),
+    category = $("#category"),
+
+    allFields = $([]).add(name).add(price).add(category);
+
+
+  function addNew() {
+
+    allFields.removeClass("ui-state-error");
+
+    $("#stuff tbody").append("<tr>" +
+      "<td>" + `<div class="radio-group">
+                    <input type="radio" id="radio1" name="itemRadio">
+                    <label for="radio1"></label>
+                </div>`+ "</td>" +
+      "<td>" + name.val() + "</td>" +
+      "<td>" + price.val() + "</td>" +
+      "<td>" + category.val() + "</td>" +
+      "</tr>");
+    dialog.dialog("close");
+  }
+
+  dialog = $("#dialog-form").dialog({
+    autoOpen: false,
+    height: 400,
+    width: 350,
+    modal: true,
+    buttons: {
+      "Add New": addNew,
+      Cancel: function () {
+        dialog.dialog("close");
+      }
+    },
+    close: function () {
+      form[0].reset();
+      allFields.removeClass("ui-state-error");
+    }
+  });
+
+  form = dialog.find("form").on("submit", function (event) {
+    event.preventDefault();
+    addNew();
+  });
+
+  $("#add-new").button().on("click", function () {
+    dialog.dialog("open");
+  });
+});</script>
+</body>
+
+
+</html>

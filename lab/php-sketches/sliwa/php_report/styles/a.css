@@ -1,0 +1,12 @@
+a {font-family: 'Courier New', Courier, monospace;
+    padding: 5px;
+    margin-bottom: 4em;
+    background-color: gainsboro;
+
+    color: magenta;
+    min-width: 100%;
+    text-align: center;
+     font-size: larger;}
+a:hover {
+    background-color: gray;
+}

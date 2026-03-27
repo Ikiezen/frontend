@@ -1,0 +1,288 @@
+body {
+    background: whitesmoke;
+    font-family: 'Montserrat', sans-serif;
+}
+
+aside {
+    width: 370px;
+    background: #1E2939;
+}
+
+.cv-photo {
+    margin-top: 25px;
+    width: 370px;
+}
+
+.contact-block {
+    margin-top: 51px;
+    margin-left: 40px;
+    color: white
+}
+
+.tech-block {
+    margin-top: 47px;
+    margin-left: 40px;
+    color: white
+}
+
+.contact-links {
+    color: white;
+}
+
+.contact-links a {
+    opacity: 0.5;
+}
+
+.soft-skills-block {
+    margin-left: 40px;
+    margin-top: 44px;
+    color: white
+}
+
+.list-secondary {
+    padding-left: 0;
+}
+
+.list-secondary li {
+    color: #FB6D3A;
+    font-size: 14px;
+    line-height: 24px;
+    margin-left: 0;
+    padding-left: 0;
+    list-style-position: inside;
+}
+
+.list-secondary span {
+    color: white;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: row-reverse;
+    width: 1200px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.bold {
+    font-weight: 700;
+}
+
+main {
+    padding: 102px 88px 102px 88px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.main-description {
+    width: 400px;
+    margin-bottom: 40px;
+}
+
+.main-description p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #595959;
+}
+
+.job-title {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 17px;
+}
+
+.main-name {
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 55px;
+}
+
+.projects {
+    width: 485px;
+    margin-bottom: 51px;
+}
+
+.main-subject {
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 27px;
+}
+
+
+.list-primary {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    color: black;
+    padding-left: 0;
+    list-style: inside;
+}
+
+.projects .list-primary {
+    list-style: inside decimal;
+}
+
+.list-primary-item {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #595959;
+    text-decoration: none;
+}
+
+.position-primary {
+    /* position orange{color} */
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+
+    /* identical to box height */
+
+    color: #000000;
+}
+
+.position-secondary {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 20px;
+
+    /* identical to box height */
+
+    color: #FB6D3A;
+}
+
+.date-primary .date-secondary {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15px;
+
+    /* identical to box height */
+
+    color: black;
+}
+
+.date-primary {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 15px;
+    color: #A8A8A8;
+}.text,
+h1,
+h2,
+li,
+dl,
+dt {
+    text-align: center;
+    color: whitesmoke;
+}
+
+img {
+    height: 400px;
+    align-items: center;
+}
+
+table tr td {
+    color: whitesmoke;
+    border-style: dotted;
+    border-width: 1px;
+    border-color: chocolate;
+    text-align: justify;
+}
+
+th {
+    color: whitesmoke;
+    border-style: dotted;
+    border-width: 1px;
+    border-color: steelblue;
+    text-align: center;
+}
+
+th :nth-child(even) {
+    color: yellow
+}body.bb {
+    background-color: rgba(11, 11, 12, 0.781);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    padding: 1rem 1rem;
+    flex-direction: column;
+}
+
+.main {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    height: 50%;
+    padding: 1rem 1rem;
+    width: 50%;
+}
+
+h2 {
+    text-align: center;
+    color: whitesmoke;
+}
+
+button.b1 {
+    background-color: black;
+    color: violet;
+    width: 20rem;
+    height: 2rem;
+    border: 2px outset violet;
+    border-radius: 0.75rem;
+    text-align: center;
+}
+
+button.b1:hover {
+    background-color: whitesmoke;
+    transition-duration: 480ms;
+}
+
+a {
+    color: coral;
+}
+
+hr {
+    width: 100%;
+    background-color: violet;
+}    .foo {
+        display: flex;
+        flex-wrap: wrap;
+        flex-flow: row wrap;
+        flex-direction: column;
+        justify-content: space-between;
+        justify-content: center;
+        justify-content: flex-start;
+        justify-content: flex-end;
+        justify-content: space-around;
+        justify-content: space-evenly;
+
+        border-top: 2px dotted black;
+    }
+
+    .bar {
+        display: flex;
+
+        /* align-items: center;
+        */
+        flex-direction: column-reverse;
+        flex-direction: row;
+        flex-direction: row-reverse;
+        flex-direction: column;
+        justify-content: center;
+
+        overflow: auto;
+        row-gap: 5ex;
+    }
+
+    .goo {
+        display: flex;
+        flex-flow: row nowrap;
+        align-items: center;
+        border-top: 2ex dotted black;
+        color: burlywood;
+        justify-content: space-evenly;
+    }
