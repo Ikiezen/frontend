@@ -1,25 +1,32 @@
+<script>
+let name = $state("")
+let surname = $state("")
+let count = $state(0)
+let names =  []
+</script>
 <h1>I guess we are starting something new...</h1>
 <h2>Full name: {name} {surname}</h2>
-<button onclick={() => count += 1}>
+<button class="flex 1fr" onclick={() => count += 1}>
 	clicks: {count}
 </button>
 
-<form>
+<form class="flex 1fr">
 	<label for=name>Name</label>
 	<input id=name bind:value={name}>
 	<label for=surname>Surname</label>
 	<input id=surname bind:value={surname}>
 	<br>
 	<br>
-    <button onclick={() => {names.push({id: count, name: name, surname: surname}); count += 1}}>
+    <button onclick={() => {names.push({
+        id: count, name: name, surname: surname
+        }
+        ); count += 1}}>
     Create
     </button>
 
     <button onclick={() => console.log(names)}>
     log to console
     </button>
-
-    <div onload='load_maps' />
 
 </form>
 
